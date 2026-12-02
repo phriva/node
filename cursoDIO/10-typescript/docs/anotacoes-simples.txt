@@ -1,0 +1,9 @@
+pra usar o type tem q baixar ele entao use o comando npm install -D typescript
+
+pra rodar o node nao le arquivos ts entao tem que rodar npx tsc nome-arquivo.ts
+
+da pra criar um script que faz a transpilação e depois roda o arquivo
+
+mas ele sempre cria arquivos adicionais com .js
+
+no terminal rodo npx tsc --init ele inicializa o type e cria a pasta tsconfig
