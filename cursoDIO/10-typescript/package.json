@@ -4,14 +4,20 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dist": "npx tsc src/index.ts",
-    "start:dev": "npm rum dist && node src/index.js"
+    "dist": "tsup src",
+    "start:dev": "tsx src/index.ts",
+    "start:dev:watch": "tsx watch src/index.ts",
+    "start:dist": "npm rum dist && node dist/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "tsup": "^9.0.0",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "tsx": "^4.23.15"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "name": "11-debug",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./lib/index.js",
+  "scripts": {
+    "dist": "tsup src",
+    "start:dev": "node src/index.ts",
+    "start:watch": "node src/index.ts",
+    "start:dist": "npm run dist && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "tslint": "^5.20.1",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2"
+  },
+  "files": [
+    "./bin/*",
+    "./lib/*"
+  ],
+  "typings": "./lib/index.d.ts"
+}
